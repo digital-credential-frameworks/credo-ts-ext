@@ -119,7 +119,7 @@ export class CheqdDidRegistrar implements DidRegistrar {
 
         // Ensure all keys are present in the did document
         for (const didDocumentKeyId of didDocumentRelativeKeyIds) {
-          didDocument.dereferenceKey(didDocumentKeyId)
+          didDocument.getVerificationMethod(didDocumentKeyId)
         }
         Kms.checkKmsKeyReferences(
           agentContext,
@@ -243,7 +243,7 @@ export class CheqdDidRegistrar implements DidRegistrar {
         }
       }
 
-      const signInputs = await this.signPayload(agentContext, payloadToSign, authentication, keys)
+      const signInputs = await this.signPayload(agentContext, payloadToSign, didDocument, authentication, keys)
 
       const response = await cheqdLedgerService.create(didDocumentJson, signInputs, versionId)
       if (response.code !== 0) {
@@ -418,7 +418,7 @@ export class CheqdDidRegistrar implements DidRegistrar {
       // Filter out all keys that are not present in the did document anymore
       didRecord.keys = didRecord.keys?.filter(({ didDocumentRelativeKeyId }) => {
         try {
-          didDocument.dereferenceKey(didDocumentRelativeKeyId)
+          didDocument.getVerificationMethod(didDocumentRelativeKeyId)
           return true
         } catch (_error) {
           return false
@@ -458,6 +458,7 @@ export class CheqdDidRegistrar implements DidRegistrar {
       const signInputs = await this.signPayload(
         agentContext,
         payloadToSign,
+        didDocument,
         // TOOD: we should also sign with the authentication entries that are removed (so we should diff)
         authentication,
         didRecord.keys
@@ -536,7 +537,13 @@ export class CheqdDidRegistrar implements DidRegistrar {
           },
         }
       }
-      const signInputs = await this.signPayload(agentContext, payloadToSign, authentication, didRecord.keys)
+      const signInputs = await this.signPayload(
+        agentContext,
+        payloadToSign,
+        didDocumentInstance,
+        authentication,
+        didRecord.keys
+      )
       const response = await cheqdLedgerService.deactivate(didDocument, signInputs, versionId)
       if (response.code !== 0) {
         throw new Error(`${response.rawLog}`)
@@ -608,6 +615,7 @@ export class CheqdDidRegistrar implements DidRegistrar {
       const signInputs = await this.signPayload(
         agentContext,
         payloadToSign,
+        didDocumentInstance,
         didDocumentInstance.verificationMethod,
         didRecord.keys
       )
@@ -646,6 +654,7 @@ export class CheqdDidRegistrar implements DidRegistrar {
   private async signPayload(
     agentContext: AgentContext,
     payload: Uint8Array,
+    didDocument: DidDocument,
     verificationMethod: VerificationMethod[] = [],
     keys?: DidDocumentKey[]
   ) {
@@ -653,7 +662,7 @@ export class CheqdDidRegistrar implements DidRegistrar {
     return await Promise.all(
       verificationMethod.map(async (method) => {
         const publicJwk = getPublicJwkFromVerificationMethod(method)
-        const key = getDidDocumentKeyForVerificationMethod(method, keys)
+        const key = getDidDocumentKeyForVerificationMethod(didDocument, method, keys)
 
         const { signature } = await kms.sign({
           data: payload,

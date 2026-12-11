@@ -136,6 +136,41 @@ describe('HederaDidRegistrar', () => {
       expect(result.didState.didDocument).toBeInstanceOf(Object)
     })
 
+    it('should keep only the record keys whose id names a verification method of the updated DID document', async () => {
+      const verificationMethod = didDocument.verificationMethod?.[0]
+      const updatedDidDocument = {
+        ...didDocument,
+        verificationMethod: [verificationMethod, { ...verificationMethod, id: `${did}/subkeys/1` }],
+        authentication: [{ ...verificationMethod, id: `${did}#key-2` }],
+      }
+      const foundDidRecord = {
+        didDocument,
+        keys: [
+          { didDocumentRelativeKeyId: '#did-root-key', kmsKeyId: 'root' },
+          { didDocumentRelativeKeyId: 'did-root-key', kmsKeyId: 'no-fragment' },
+          { didDocumentRelativeKeyId: 'keys/1', kmsKeyId: 'suffix-of-path' },
+          { didDocumentRelativeKeyId: '#key-2', kmsKeyId: 'embedded' },
+        ],
+      } as unknown as DidRecord
+
+      mockFunction(mockLedgerService.resolveDid).mockResolvedValue({
+        didDocument,
+        didDocumentMetadata: { deactivated: false },
+        didResolutionMetadata,
+      })
+      mockFunction(mockDidRepository.findCreatedDid).mockResolvedValue(foundDidRecord)
+      mockFunction(mockLedgerService.updateDid).mockResolvedValue({ did, didDocument: updatedDidDocument })
+
+      const result = await registrar.update(mockAgentContext, {
+        did,
+        didDocumentOperation: 'setDidDocument',
+        didDocument: {},
+      })
+
+      expect(result.didState.state).toBe('finished')
+      expect(foundDidRecord.keys?.map((key) => key.kmsKeyId)).toEqual(['root', 'embedded'])
+    })
+
     it('should return failed state if DID not found or deactivated', async () => {
       mockFunction(mockLedgerService.resolveDid).mockResolvedValue({
         didDocument,
