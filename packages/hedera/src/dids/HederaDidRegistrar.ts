@@ -90,8 +90,12 @@ export class HederaDidRegistrar implements DidRegistrar {
         secret: { keys },
       })
 
-      didRecord.didDocument = JsonTransformer.fromJSON(updatedDidDocument, DidDocument)
-      didRecord.keys = this.filterRelevantDidDocumentKeys(didRecord.didDocument, keys)
+      const credoDidDocument = JsonTransformer.fromJSON(updatedDidDocument, DidDocument)
+      didRecord.didDocument = credoDidDocument
+      didRecord.keys = keys.filter(
+        ({ didDocumentRelativeKeyId }) =>
+          credoDidDocument.findVerificationMethodById(didDocumentRelativeKeyId) !== undefined
+      )
       await didRepository.update(agentContext, didRecord)
 
       return {
@@ -175,15 +179,5 @@ export class HederaDidRegistrar implements DidRegistrar {
       ...keys1,
       ...keys2.filter((k2) => !keys1.some((k1) => k1.didDocumentRelativeKeyId === k2.didDocumentRelativeKeyId)),
     ]
-  }
-
-  private filterRelevantDidDocumentKeys(didDocument: DidDocument, keys: DidDocumentKey[]): DidDocumentKey[] {
-    if (!didDocument.verificationMethod?.length) return []
-
-    return keys.filter(({ didDocumentRelativeKeyId }) =>
-      didDocument.verificationMethod?.some((verificationMethod) =>
-        verificationMethod.id.endsWith(didDocumentRelativeKeyId)
-      )
-    )
   }
 }

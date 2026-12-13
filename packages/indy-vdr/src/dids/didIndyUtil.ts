@@ -201,7 +201,7 @@ export async function verificationPublicJwkForIndyDid(agentContext: AgentContext
 
   const { keys, didDocument } = await didsApi.resolveCreatedDidDocumentWithKeys(did)
 
-  const verificationMethod = didDocument.dereferenceKey('#verkey')
+  const verificationMethod = didDocument.getVerificationMethod('#verkey')
   const key = keys?.find((key) => key.didDocumentRelativeKeyId === '#verkey')
 
   const publicJwk = getPublicJwkFromVerificationMethod(verificationMethod)
