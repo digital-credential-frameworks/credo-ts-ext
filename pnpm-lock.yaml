@@ -183,17 +183,17 @@ catalogs:
       specifier: ^0.36.2
       version: 0.36.2
     '@credo-ts/anoncreds':
-      specifier: 0.8.0-alpha-20261211150212
-      version: 0.8.0-alpha-20261211150212
+      specifier: 0.8.0-alpha-20261219001835
+      version: 0.8.0-alpha-20261219001835
     '@credo-ts/askar':
-      specifier: 0.8.0-alpha-20261211150212
-      version: 0.8.0-alpha-20261211150212
+      specifier: 0.8.0-alpha-20261219001835
+      version: 0.8.0-alpha-20261219001835
     '@credo-ts/core':
-      specifier: 0.8.0-alpha-20261211150212
-      version: 0.8.0-alpha-20261211150212
+      specifier: 0.8.0-alpha-20261219001835
+      version: 0.8.0-alpha-20261219001835
     '@credo-ts/node':
-      specifier: 0.8.0-alpha-20261211150212
-      version: 0.8.0-alpha-20261211150212
+      specifier: 0.8.0-alpha-20261219001835
+      version: 0.8.0-alpha-20261219001835
     '@hyperledger/anoncreds-nodejs':
       specifier: 0.5.0
       version: 0.5.0
@@ -246,13 +246,13 @@ importers:
         version: 3.0.3
       '@credo-ts/askar':
         specifier: 'catalog:'
-        version: 0.8.0-alpha-20261211150212(@openwallet-foundation/askar-shared@0.7.0)(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+        version: 0.8.0-alpha-20261219001835(@openwallet-foundation/askar-shared@0.7.0)(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@credo-ts/core':
         specifier: 'catalog:'
-        version: 0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+        version: 0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@credo-ts/node':
         specifier: 'catalog:'
-        version: 0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+        version: 0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@openwallet-foundation/askar-nodejs':
         specifier: 'catalog:'
         version: 0.7.0
@@ -313,16 +313,16 @@ importers:
     devDependencies:
       '@credo-ts/anoncreds':
         specifier: 'catalog:'
-        version: 0.8.0-alpha-20261211150212(@credo-ts/didcomm@0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1))(@hyperledger/anoncreds-shared@0.5.0)(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+        version: 0.8.0-alpha-20261219001835(@credo-ts/didcomm@0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1))(@hyperledger/anoncreds-shared@0.5.0)(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@credo-ts/askar':
         specifier: 'catalog:'
-        version: 0.8.0-alpha-20261211150212(@openwallet-foundation/askar-shared@0.7.0)(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+        version: 0.8.0-alpha-20261219001835(@openwallet-foundation/askar-shared@0.7.0)(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@credo-ts/core':
         specifier: 'catalog:'
-        version: 0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+        version: 0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@credo-ts/node':
         specifier: 'catalog:'
-        version: 0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+        version: 0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@hyperledger/anoncreds-nodejs':
         specifier: 'catalog:'
         version: 0.5.0
@@ -365,16 +365,16 @@ importers:
     devDependencies:
       '@credo-ts/anoncreds':
         specifier: 'catalog:'
-        version: 0.8.0-alpha-20261211150212(@credo-ts/didcomm@0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1))(@hyperledger/anoncreds-shared@0.5.0)(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+        version: 0.8.0-alpha-20261219001835(@credo-ts/didcomm@0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1))(@hyperledger/anoncreds-shared@0.5.0)(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@credo-ts/askar':
         specifier: 'catalog:'
-        version: 0.8.0-alpha-20261211150212(@openwallet-foundation/askar-shared@0.7.0)(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+        version: 0.8.0-alpha-20261219001835(@openwallet-foundation/askar-shared@0.7.0)(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@credo-ts/core':
         specifier: 'catalog:'
-        version: 0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+        version: 0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@credo-ts/node':
         specifier: 'catalog:'
-        version: 0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+        version: 0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@hiero-did-sdk/anoncreds':
         specifier: ^0.1.8
         version: 0.1.8(bn.js@5.2.3)(react-native@0.88.1(@babel/core@7.29.13(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(supports-color@8.1.1)
@@ -395,10 +395,10 @@ importers:
     devDependencies:
       '@credo-ts/anoncreds':
         specifier: 'catalog:'
-        version: 0.8.0-alpha-20261211150212(@credo-ts/didcomm@0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1))(@hyperledger/anoncreds-shared@0.5.0)(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+        version: 0.8.0-alpha-20261219001835(@credo-ts/didcomm@0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1))(@hyperledger/anoncreds-shared@0.5.0)(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@credo-ts/core':
         specifier: 'catalog:'
-        version: 0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+        version: 0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@hyperledger/anoncreds-nodejs':
         specifier: 'catalog:'
         version: 0.5.0
@@ -410,7 +410,7 @@ importers:
         version: 0.3.0
       '@stablelib/ed25519':
         specifier: ^2.0.2
-        version: 2.1.0
+        version: 2.1.2
       rxjs:
         specifier: 'catalog:'
         version: 7.8.2
@@ -721,28 +721,28 @@ packages:
   '@cosmjs/utils@0.36.2':
     resolution: {integrity: sha512-OOr2HU/Ph+/GI1Fx2UCf3LOyX9YTCP51d2HitTOjjEJRYnkfKXP3lMBl1FZo5QaFWxnfuBc+Cj+cSoiQUJRyzQ==}
 
-  '@credo-ts/anoncreds@0.8.0-alpha-20261211150212':
-    resolution: {integrity: sha512-wWBZVNBYKYe3fHWEJU4S0Ad7GnMEPrZLq4L4CL97BtFwuDlQY1leq20mn9vHARxBTW3mWZd7rVxGEwmNCQX9DA==}
+  '@credo-ts/anoncreds@0.8.0-alpha-20261219001835':
+    resolution: {integrity: sha512-q81GIRce3K/dubomKV5LXqFcC7aawPYxwAZNHaApDl4AJ0YKOzzzzIRxUbdTXqkt8Ev7ttb6RX9LogZKq9I8GA==}
     peerDependencies:
-      '@credo-ts/didcomm': 0.8.0-alpha-20261211150212
+      '@credo-ts/didcomm': 0.8.0-alpha-20261219001835
       '@hyperledger/anoncreds-shared': ^0.4.1 || ^0.5.0 || ^0.6.0
     peerDependenciesMeta:
       '@credo-ts/didcomm':
         optional: true
 
-  '@credo-ts/askar@0.8.0-alpha-20261211150212':
-    resolution: {integrity: sha512-iSVU1fhxbEEqyffWslZLo1aNYclClfKb5I8s2ucr6rRprkyI3oaDqx+6kkXwuk06CWz107cXsOXtsR3hUsOybQ==}
+  '@credo-ts/askar@0.8.0-alpha-20261219001835':
+    resolution: {integrity: sha512-vfHBp15eWTP2dkQazA+gYfPbf74NCIwvxIejBa1+m8005kr/OqxIgPFnZ+ojL8K8JUqPEw73VyePq4a1tiE/qw==}
     peerDependencies:
       '@openwallet-foundation/askar-shared': ^0.4.3 || ^0.5.0 || ^0.6.0 || ^0.7.0
 
-  '@credo-ts/core@0.8.0-alpha-20261211150212':
-    resolution: {integrity: sha512-uPOWZRo/z+s0jZ1TLhv4ItJYlHhuiz368onq/GvDHar4epqhPHxYi2581lHiAzLOY/xQXn/L/kWgFy3/JJXjWQ==}
+  '@credo-ts/core@0.8.0-alpha-20261219001835':
+    resolution: {integrity: sha512-Z8Ajs7DZDIPo81OsBhuXecTR53T38nKOk3IGt3z4Wzn9uy9K+NQWgLVVWZatcVKJiZCHNSHx376Vb4y+gPd1JA==}
 
-  '@credo-ts/didcomm@0.8.0-alpha-20261211150212':
-    resolution: {integrity: sha512-TPAeMFk7KPjK81JpMbHxy2MB2gz0Dc/SsVBg6SFuu2qs8eyuTqbXKW1wlbTjrvbZs3m81pAaCYplYxrVCm1EWg==}
+  '@credo-ts/didcomm@0.8.0-alpha-20261219001835':
+    resolution: {integrity: sha512-YqMx5jMEzesoiB3Mk9iEZoUzUdwGyQKhU9UCyPlRorfPKG4U6SJjkTKuqCfZdk8ZZUhP88vO9gMA1g2E/dZDug==}
 
-  '@credo-ts/node@0.8.0-alpha-20261211150212':
-    resolution: {integrity: sha512-D3xIDAAD1iFWP2+kVSE2GivcuNRNlfK7gLZqIxar/iYPq4Ni+u556JojdVYJXhQ6TFliVar49OO8ADtb/zm5tA==}
+  '@credo-ts/node@0.8.0-alpha-20261219001835':
+    resolution: {integrity: sha512-psWr7sG83BGoaviASYwN8SxOsTPupfrGDXUuzX59nRBCvotx85PXLlHPCtnjrCbvvdmOwcoV5lL81rXdmNtqVw==}
     engines: {node: '>=22'}
 
   '@digitalbazaar/credentials-context@3.2.0':
@@ -1610,9 +1610,6 @@ packages:
   '@stablelib/binary@2.0.1':
     resolution: {integrity: sha512-U9iAO8lXgEDONsA0zPPSgcf3HUBNAqHiJmSHgZz62OvC3Hi2Bhc5kTnQ3S1/L+sthDTHtCMhcEiklmIly6uQ3w==}
 
-  '@stablelib/ed25519@2.1.0':
-    resolution: {integrity: sha512-8GLWoJur9nJiErABKHs5MjceSiYJJ2n8QP9k8Q5x6GWU2y5oAQ6qzPh8kCgQy5aHlUxcmRA1frQ5Gu2bHoIDPw==}
-
   '@stablelib/ed25519@2.1.2':
     resolution: {integrity: sha512-nOPJOENrRqvdxfZc+33c6ybcflRlHHj63825CjEiMQexLavJayj0o8Rde8FuS8whwKQEy8iZtPBPBvoPSN78qw==}
 
@@ -1624,9 +1621,6 @@ packages:
 
   '@stablelib/random@2.0.1':
     resolution: {integrity: sha512-W6GAtXEEs7r+dSbuBsvoFmlyL3gLxle41tQkjKu17dDWtDdjhVUbtRfRCQcCUeczwkgjQxMPopgwYEvxXtHXGw==}
-
-  '@stablelib/sha512@2.0.1':
-    resolution: {integrity: sha512-DUNe5cbnoH3sSIN+MG04RvTCLXtkbyy/SnQxiNO+GgF/KSXkkUSlF6mUVvCUdZBZ2X3NgogR+tAvaRSn8wxnLw==}
 
   '@stablelib/sha512@2.0.3':
     resolution: {integrity: sha512-sG3nsxCXHQb/YU/7nOFZUsks8x+2OLOfcVQY4A5DgzZ/mrF5af6c77xSRmV9hnnMe6tHgy/o5NWIOVuE0A9Ryw==}
@@ -4138,7 +4132,7 @@ snapshots:
       '@cosmjs/stargate': 0.36.2
       '@cosmjs/tendermint-rpc': 0.36.2
       '@cosmjs/utils': 0.36.2
-      '@stablelib/ed25519': 2.1.0
+      '@stablelib/ed25519': 2.1.2
       '@types/secp256k1': 4.0.7
       cosmjs-types: 0.10.1
       did-jwt: 8.0.18
@@ -4257,10 +4251,10 @@ snapshots:
 
   '@cosmjs/utils@0.36.2': {}
 
-  '@credo-ts/anoncreds@0.8.0-alpha-20261211150212(@credo-ts/didcomm@0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1))(@hyperledger/anoncreds-shared@0.5.0)(@typescript/typescript6@6.0.2)(supports-color@8.1.1)':
+  '@credo-ts/anoncreds@0.8.0-alpha-20261219001835(@credo-ts/didcomm@0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1))(@hyperledger/anoncreds-shared@0.5.0)(@typescript/typescript6@6.0.2)(supports-color@8.1.1)':
     dependencies:
       '@astronautlabs/jsonpath': 1.1.2
-      '@credo-ts/core': 0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+      '@credo-ts/core': 0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@hyperledger/anoncreds-shared': 0.5.0
       '@sphereon/pex-models': 2.3.2
       class-transformer: 0.5.1
@@ -4268,14 +4262,14 @@ snapshots:
       reflect-metadata: 0.2.2
       zod: 4.6.7
     optionalDependencies:
-      '@credo-ts/didcomm': 0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+      '@credo-ts/didcomm': 0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
       - typescript
 
-  '@credo-ts/askar@0.8.0-alpha-20261211150212(@openwallet-foundation/askar-shared@0.7.0)(@typescript/typescript6@6.0.2)(supports-color@8.1.1)':
+  '@credo-ts/askar@0.8.0-alpha-20261219001835(@openwallet-foundation/askar-shared@0.7.0)(@typescript/typescript6@6.0.2)(supports-color@8.1.1)':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+      '@credo-ts/core': 0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@noble/curves': 2.4.0
       '@openwallet-foundation/askar-shared': 0.7.0
       '@panva/hpke-noble': 1.1.9(hpke@1.1.10)
@@ -4288,7 +4282,7 @@ snapshots:
       - supports-color
       - typescript
 
-  '@credo-ts/core@0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1)':
+  '@credo-ts/core@0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1)':
     dependencies:
       '@animo-id/pex': 6.1.1(supports-color@8.1.1)
       '@astronautlabs/jsonpath': 1.1.2
@@ -4333,9 +4327,9 @@ snapshots:
       - supports-color
       - typescript
 
-  '@credo-ts/didcomm@0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1)':
+  '@credo-ts/didcomm@0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1)':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+      '@credo-ts/core': 0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@stablelib/ed25519': 2.1.2
       class-transformer: 0.5.1
       class-validator: 0.14.4
@@ -4347,10 +4341,10 @@ snapshots:
       - supports-color
       - typescript
 
-  '@credo-ts/node@0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1)':
+  '@credo-ts/node@0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1)':
     dependencies:
-      '@credo-ts/core': 0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
-      '@credo-ts/didcomm': 0.8.0-alpha-20261211150212(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+      '@credo-ts/core': 0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
+      '@credo-ts/didcomm': 0.8.0-alpha-20261219001835(@typescript/typescript6@6.0.2)(supports-color@8.1.1)
       '@types/express': 5.0.6
       '@types/node': 22.20.5
       '@types/ws': 8.18.2
@@ -5399,12 +5393,6 @@ snapshots:
     dependencies:
       '@stablelib/int': 2.0.1
 
-  '@stablelib/ed25519@2.1.0':
-    dependencies:
-      '@stablelib/random': 2.0.1
-      '@stablelib/sha512': 2.0.1
-      '@stablelib/wipe': 2.0.1
-
   '@stablelib/ed25519@2.1.2':
     dependencies:
       '@stablelib/random': 2.0.1
@@ -5418,12 +5406,6 @@ snapshots:
   '@stablelib/random@2.0.1':
     dependencies:
       '@stablelib/binary': 2.0.1
-      '@stablelib/wipe': 2.0.1
-
-  '@stablelib/sha512@2.0.1':
-    dependencies:
-      '@stablelib/binary': 2.0.1
-      '@stablelib/hash': 2.0.0
       '@stablelib/wipe': 2.0.1
 
   '@stablelib/sha512@2.0.3':
