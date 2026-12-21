@@ -16,7 +16,7 @@ concurrency:
 jobs:
   release:
     runs-on: ubuntu-latest
-    if: github.repository == 'openwallet-foundation/credo-ts-ext'
+    if: github.repository == 'digital-credential-frameworks/credo-ts-ext'
     steps:
       - uses: actions/checkout@v7
         with:
@@ -42,7 +42,7 @@ jobs:
 
   release-alpha:
     runs-on: ubuntu-latest
-    if: "github.repository == 'openwallet-foundation/credo-ts-ext' && !startsWith(github.event.head_commit.message, 'chore(release): new version')"
+    if: "github.repository == 'digital-credential-frameworks/credo-ts-ext' && !startsWith(github.event.head_commit.message, 'chore(release): new version')"
     steps:
       - uses: actions/checkout@v7
         with:
