@@ -1,5 +1,17 @@
 # @credo-ts/hedera
 
+## 0.8.0
+
+### Minor Changes
+
+- f1cae38: Move `@credo-ts/hedera` into Credo Extensions while retaining its npm package name and public entry points. This release
+  keeps Hedera DID and AnonCreds support, including the dedicated `/anoncreds` entry point, optional AnonCreds peers,
+  second-based revocation timestamps, same-second status-list resolution, and signing with the expected public key.
+
+### Patch Changes
+
+- e13d17d: After a did:hedera update, the registrar keeps a record key only when its `didDocumentRelativeKeyId` names a verification method of the updated DID document, compared by absolute id as `@credo-ts/core` binds keys. Before, it kept a key whose id was a suffix of a method id, such as `keys/1` for `subkeys/1` or `key-1` for `#key-1`, and dropped keys of methods embedded in a verification relationship.
+
 ## 0.7.1
 
 ### Patch Changes

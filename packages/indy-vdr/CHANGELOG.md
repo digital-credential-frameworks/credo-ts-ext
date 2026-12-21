@@ -2,6 +2,19 @@
 
 For 0.7.x release notes, see the [Credo-ts changelog](https://github.com/openwallet-foundation/credo-ts/blob/main/packages/indy-vdr/CHANGELOG.md).
 
+## 0.8.0
+
+### Minor Changes
+
+- 1a36deb: This release removes `did:sov` support and moves the AnonCreds registry to the `@credo-ts/indy-vdr/anoncreds` entry point. These breaking changes require Credo 0.8.0 or later.
+
+### Patch Changes
+
+- 46de9de: Support percent-encoded AnonCreds identifiers in the Indy-VDR registry and add an opt-in option for generating them.
+- e13d17d: Support the DID URL dereferencing API of `@credo-ts/core`, which needs a `@credo-ts/core` 0.8.0 alpha from 11 December 2026 or later. Verification methods are looked up with `DidDocument.getVerificationMethod`. The did:cheqd registrar binds each signing key to its KMS key by absolute id, so a `didDocumentRelativeKeyId` must name the method exactly, such as `#key-1`, rather than a suffix of its id.
+- 46de9de: Pass the expected public JWK through Indy VDR single-signature and multi-signature operations so the KMS can verify the signing key before signing.
+- 46de9de: Preserve revocation status list resolution for locally stored registry definitions created before issuance-type metadata was stored.
+
 ## 0.7.1
 
 ### Patch Changes
